@@ -7,7 +7,7 @@
 
 ### 👩‍💻 About Me
 - 🎓 Master’s Student in **Data Analytics** at *San Jose State University* (Expected Dec 2026)  
-- 🔭 Currently working on **Forecast Blackout** — predicting power outages using weather + grid data  
+- 🔭 Currently working on **Distributed Airbnb Platform** — building a full-stack microservice architecture for real-time booking and user management 
 - 💡 Passionate about **Explainable AI**, **Computer Vision**, and **MLOps**  
 - 🧠 Previously trained at **Samsung Innovation Campus** & **Samsung R&D Lab**  
 - 📫 How to reach me: [iaishwarya002@gmail.com](mailto:iaishwarya002@gmail.com)  
